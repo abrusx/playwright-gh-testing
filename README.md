@@ -18,4 +18,4 @@ npm test
 
 Результат прогона:
 
-![Результаты тестов](screenshots/tests-passed.png)
+![Результаты тестов](screenshots/screenshot-tests.png)
